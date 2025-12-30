@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Account Deletion Policy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #222;
+        }
+        a {
+            color: #0066cc;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Account Deletion Policy</h1>
+
+        <p>
+            Users of our mobile application can request deletion of their account
+            and associated personal data at any time.
+        </p>
+
+        <h2>How to Request Account Deletion</h2>
+        <p>
+            To delete your account, please send an email from your registered email
+            address to:
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+            <a href="mailto:pranjalpranjal450@gmail.com">
+                pranjalpranjal450@gmail.com
+            </a>
+        </p>
+
+        <h2>What Data Will Be Deleted</h2>
+        <p>
+            Upon successful verification, your account and all associated personal
+            data will be permanently deleted from our systems.
+        </p>
+
+        <h2>Deletion Timeline</h2>
+        <p>
+            Account deletion requests are processed within <strong>7 days</strong>.
+            Some data may be retained if required by law or for legal obligations.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+            If you have any questions regarding account deletion, please contact us
+            at the email address above.
+        </p>
+
+        <p><em>Last updated: 2025</em></p>
+    </div>
+</body>
+</html>
